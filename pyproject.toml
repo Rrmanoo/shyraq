@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-multimodal-pipeline"
+version = "0.1.0"
+description = "Automated video multimodal analysis pipeline integrating ASR and Vision-LLM via API"
+authors = [{ name = "Video Multimodal Team" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28.0",
+    "pyyaml>=6.0",
+    "opencv-python>=4.8.0",
+    "imageio-ffmpeg>=0.4.9",
+    "scenedetect>=0.6.0",
+    "tqdm>=4.65.0",
+    "numpy>=1.24.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["src", "src.*"]
+
+[project.scripts]
+video-pipeline = "src.pipeline:main"
+
+[project.optional-dependencies]
+web = ["fastapi>=0.141.1", "uvicorn>=0.53.0", "python-multipart>=0.0.32"]
+test = ["httpx2>=2.13.1"]

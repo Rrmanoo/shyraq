@@ -1,0 +1,15 @@
+# Public example configuration. Set TILQAZYNA_API_KEY in the shell.
+asr:
+  provider: tilqazyna
+  model: til-asr
+vision:
+  provider: tilqazyna
+  model: qwen
+tts:
+  model: til-tts
+  voice: default
+sampling:
+  strategy: adaptive
+  max_frames_to_process: 60
+output:
+  output_dir: ./output

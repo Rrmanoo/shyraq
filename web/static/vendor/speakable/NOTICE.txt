@@ -1,0 +1,4 @@
+Speakable by tollwerk GmbH, MIT license.
+Source: https://github.com/tollwerk/speakable/blob/main/src/spkbl.js
+Adaptation: exposes AstParser as ShyraqReaderParser; synthesis and UI are supplied by page-reader.js.
+Original license retained in LICENSE.

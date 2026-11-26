@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.env.*
+.DS_Store
+/output/
+/all_video_examples/*
+!/all_video_examples/synthetic-demo.mp4

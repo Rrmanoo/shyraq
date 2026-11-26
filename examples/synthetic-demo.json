@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "filename": "synthetic-demo.mp4",
+    "duration_seconds": 8,
+    "fps": 25,
+    "asr_model": "not used (silent clip)",
+    "vlm_model": "handwritten demo"
+  },
+  "overall_summary": "Қою көк фонда алдымен сол жақта сары шаршы көрінеді. Кейін оның орнына оң жақта көгілдір шаршы пайда болады.",
+  "timeline": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "spoken_text": "",
+      "visual_description": "Қою көк фонның сол жағында сары шаршы көрінеді."
+    },
+    {
+      "start_time": 4,
+      "end_time": 8,
+      "spoken_text": "",
+      "visual_description": "Сары шаршы жоғалып, оң жақта көгілдір шаршы пайда болады."
+    }
+  ]
+}
